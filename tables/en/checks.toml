@@ -1,0 +1,172 @@
+# Default selection: Randomizer v0.4.1 "Hints for key items", excluding Path of the Dragon.
+# 17 major key-item LOCATIONS (not the randomized item contents).
+# Source: user ItemLotParam.csv, existing goods registry, randomizer major-key-item list.
+# Dynamic checks use vanilla_flag only in vanilla mode. Unresolved rows remain unknown.
+# related_lot_ids: exact vanilla group. randomizer_lot_groups: audited alternatives
+# accepted only with the original acquisition flag and exact peer membership.
+# continuation_end: bounded, previously unused vanilla IDs after a contiguous group.
+# shop_flag: validated finite-shop purchase bit; requires matching shop rows in randomizer mode.
+
+[[check]]
+region = "Cemetery of Ash"
+name = "Coiled Sword"
+place = "Iudex Gundyr reward"
+dynamic = true
+lot_id = 2180
+continuation_end = 2187
+randomizer_lot_groups = [[2180, 2181]]
+vanilla_flag = 50002180
+
+[[check]]
+region = "Firelink Shrine"
+name = "Lift Chamber Key"
+place = "Ringfinger Leonhard reward"
+dynamic = true
+lot_id = 60910
+randomizer_lot_groups = [[50901, 60910], [50902, 50903, 60910, 60911], [50901, 50902, 60910, 60911]]
+vanilla_flag = 50006091
+related_lot_ids = [50902]
+
+[[check]]
+region = "Firelink Shrine"
+name = "Tower Key"
+place = "Shrine Handmaid"
+dynamic = true
+shop_flag = 74001020
+
+[[check]]
+region = "High Wall of Lothric"
+name = "Cell Key"
+place = "High Wall of Lothric pickup"
+dynamic = true
+lot_id = 3000210
+continuation_end = 3000217
+vanilla_flag = 53000210
+
+[[check]]
+region = "High Wall of Lothric"
+name = "Small Lothric Banner"
+place = "High Priestess Emma reward"
+dynamic = true
+lot_id = 62300
+randomizer_lot_groups = [[52301, 62300], [52302, 62300]]
+vanilla_flag = 50006232
+related_lot_ids = [52300]
+
+[[check]]
+region = "High Wall of Lothric"
+name = "Basin of Vows"
+place = "High Priestess Emma reward"
+dynamic = true
+lot_id = 62320
+randomizer_lot_groups = [[52300, 62320], [52300, 52301, 62320, 62321]]
+vanilla_flag = 50006230
+related_lot_ids = [52302]
+
+[[check]]
+region = "Farron Keep"
+name = "Cinders of a Lord (Abyss Watchers)"
+place = "Abyss Watchers reward"
+dynamic = true
+lot_id = 2100
+continuation_end = 2107
+vanilla_flag = 50002100
+related_lot_ids = [2101]
+
+[[check]]
+region = "Cathedral of the Deep"
+name = "Small Doll"
+place = "Deacons of the Deep reward"
+dynamic = true
+lot_id = 2110
+vanilla_flag = 50002110
+
+[[check]]
+region = "Anor Londo"
+name = "Cinders of a Lord (Aldrich)"
+place = "Aldrich reward"
+dynamic = true
+lot_id = 2130
+continuation_end = 2137
+randomizer_lot_groups = [[2130, 2131, 2132]]
+vanilla_flag = 50002130
+related_lot_ids = [2131]
+
+[[check]]
+region = "Irithyll Dungeon"
+name = "Jailbreaker's Key"
+place = "Irithyll Dungeon pickup"
+dynamic = true
+lot_id = 3900040
+continuation_end = 3900047
+vanilla_flag = 53900040
+
+[[check]]
+region = "Irithyll Dungeon"
+name = "Jailer's Key Ring"
+place = "Irithyll Dungeon pickup"
+dynamic = true
+lot_id = 3900520
+continuation_end = 3900527
+vanilla_flag = 53900520
+
+[[check]]
+region = "Irithyll Dungeon"
+name = "Old Cell Key"
+place = "Irithyll Dungeon pickup"
+dynamic = true
+lot_id = 3900610
+continuation_end = 3900617
+vanilla_flag = 53900610
+
+[[check]]
+region = "Profaned Capital"
+name = "Cinders of a Lord (Yhorm)"
+place = "Yhorm reward"
+dynamic = true
+lot_id = 2170
+continuation_end = 2177
+randomizer_lot_groups = [[2170, 2171, 2172]]
+vanilla_flag = 50002170
+related_lot_ids = [2171]
+
+[[check]]
+region = "Grand Archives"
+name = "Grand Archives Key"
+place = "Black Hand Gotthard pickup"
+dynamic = true
+lot_id = 57000
+continuation_end = 57007
+vanilla_flag = 50006700
+related_lot_ids = [57001]
+
+[[check]]
+region = "Grand Archives"
+name = "Cinders of a Lord (Lothric)"
+place = "Twin Princes reward"
+dynamic = true
+lot_id = 2040
+continuation_end = 2047
+randomizer_lot_groups = [[2040, 2041, 2042]]
+vanilla_flag = 50002040
+related_lot_ids = [2041]
+
+[[check]]
+region = "Ashes of Ariandel"
+name = "Contraption Key"
+place = "Sir Vilhelm reward"
+dynamic = true
+dlc = true
+lot_id = 55200
+randomizer_lot_groups = [[55200, 55201]]
+vanilla_flag = 50006520
+
+[[check]]
+region = "The Dreg Heap"
+name = "Small Envoy Banner"
+place = "Dreg Heap pickup"
+dynamic = true
+dlc = true
+lot_id = 5000600
+continuation_end = 5000607
+vanilla_flag = 55000600

@@ -1,0 +1,7 @@
+/target/
+/dist/
+/build.log
+/logs/
+/challenge_state.toml
+__pycache__/
+*.pyc

@@ -1,0 +1,8 @@
+# Native plugin allowlist. Only enable DLLs you trust.
+# Restart the game after making changes.
+enabled = true
+
+[[plugins]]
+id = "ds3_example"
+enabled = false
+show_metrics_in_main = true

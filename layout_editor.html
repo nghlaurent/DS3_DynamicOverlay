@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DS3 Overlay — Layout Editor</title>
+  <link rel="stylesheet" href="layout_editor_assets/style.css?v=11" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">◈</span>
+      <h1 data-i18n="brandTitle">Layout Editor</h1>
+      <span class="brand-sub">Dark Souls III</span>
+      <span class="brand-sub" data-i18n="previewOnly">Preview • simulated values</span>
+    </div>
+    <div class="topbar-actions">
+      <div class="lang-switch" role="group" data-i18n-aria="langSwitch" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="fr">FR</button>
+      </div>
+      <label class="btn btn-ghost" for="import-file">
+        <span data-i18n="importLayout">Import layout file</span>
+        <input id="import-file" type="file" accept=".toml" hidden />
+      </label>
+      <button id="btn-new" class="btn btn-ghost" type="button" data-i18n="new">New</button>
+      <button id="btn-export" class="btn btn-primary" type="button" data-i18n="exportLayout">Export layout file</button>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <aside class="panel panel-left">
+      <section class="panel-block">
+        <h2 data-i18n="palette">Palette</h2>
+        <p class="hint" data-i18n="paletteHint">Drag an item onto the grid.</p>
+        <div id="palette-metrics" class="palette"></div>
+        <h3 class="subhead" data-i18n="text">Text</h3>
+        <div id="palette-label" class="palette"></div>
+        <h3 class="subhead"><span data-i18n="items">Items</span> <span id="catalog-count" class="badge"></span></h3>
+        <div id="palette-item-sections" class="item-sections"></div>
+      </section>
+    </aside>
+
+    <main class="canvas-area">
+      <div class="canvas-toolbar">
+        <div class="section-tabs" id="section-tabs"></div>
+        <div class="canvas-toolbar-spacer"></div>
+        <div id="trash-zone" class="trash-zone" data-i18n-title="trashHint" title="">🗑</div>
+        <span id="grid-info" class="muted"></span>
+      </div>
+      <div class="canvas-wrapper">
+        <div id="grid-canvas" class="grid-canvas"></div>
+      </div>
+    </main>
+
+    <aside class="panel panel-right">
+      <section class="panel-block" id="props-empty">
+        <h2 data-i18n="properties">Properties</h2>
+        <p class="hint" data-i18n="propertiesHint">Select a tile or configure the grid.</p>
+      </section>
+
+      <section class="panel-block hidden" id="props-tile">
+        <h2 data-i18n="tile">Tile</h2>
+        <p id="props-multi-hint" class="hint hidden"></p>
+        <div id="props-fields">
+        <div class="field">
+          <label data-i18n="type">Type</label>
+          <input id="prop-kind" class="input" type="text" readonly />
+        </div>
+        <div class="field" id="field-label">
+          <label data-i18n="label">Label</label>
+          <textarea id="prop-label" class="input input-label" rows="2"></textarea>
+        </div>
+        <div class="field hidden" id="field-metric">
+          <label data-i18n="metric">Metric</label>
+          <select id="prop-metric" class="input"></select>
+        </div>
+        <div class="field hidden" id="field-pb-source">
+          <label data-i18n="pbSource">PB metric</label>
+          <select id="prop-pb-source" class="input"></select>
+        </div>
+        <div class="field hidden" id="field-pb-mode">
+          <label data-i18n="pbMode">PB mode</label>
+          <select id="prop-pb-mode" class="input">
+            <option value="max" data-i18n="pbModeMax">max</option>
+            <option value="min" data-i18n="pbModeMin">min</option>
+          </select>
+        </div>
+        <div class="field hidden" id="field-key">
+          <label data-i18n="key">Key</label>
+          <input id="prop-key" class="input" type="text" />
+        </div>
+        <div class="field hidden" id="field-show-max">
+          <label class="checkbox-label">
+            <input id="prop-show-max" type="checkbox" />
+            <span data-i18n="showMax">show_max</span>
+          </label>
+        </div>
+        <div class="field hidden" id="field-metric-max">
+          <label data-i18n="metricMax">max</label>
+          <div class="field-row">
+            <select id="prop-max-mode" class="input">
+              <option value="auto" data-i18n="metricMaxAuto">auto</option>
+              <option value="manual" data-i18n="metricMaxManual">manual</option>
+            </select>
+            <input id="prop-max-value" class="input input-num" type="number" min="1" />
+          </div>
+        </div>
+        <div class="field hidden" id="field-track-equipped">
+          <label class="checkbox-label">
+            <input id="prop-track-equipped" type="checkbox" />
+            <span data-i18n="trackEquipped">track_equipped</span>
+          </label>
+        </div>
+        <div class="field hidden" id="field-historic">
+          <label class="checkbox-label">
+            <input id="prop-historic" type="checkbox" />
+            <span data-i18n="historic">historic</span>
+          </label>
+        </div>
+        <div class="field hidden" id="field-icon">
+          <label data-i18n="iconOptional">Icon (optional)</label>
+          <input id="prop-icon" class="input" type="text" data-i18n-placeholder="iconPlaceholder" placeholder="estus_shard, calamity_ring…" />
+        </div>
+        <div class="field" id="field-show-border">
+          <label class="checkbox-label">
+            <input id="prop-show-border" type="checkbox" checked />
+            <span data-i18n="showBorder">show_border</span>
+          </label>
+        </div>
+        <div class="field" id="field-tile-font">
+          <label data-i18n="tileFont">font (tile)</label>
+          <p class="hint" data-i18n="tileFontHint">Optional override for this tile. Empty = use [style].font.</p>
+          <div class="font-combo" data-font-combo="prop">
+            <input id="prop-font" class="input font-combo__input" type="text" data-i18n-placeholder="tileFontPlaceholder" placeholder="(layout default)" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" />
+            <button type="button" class="font-combo__toggle" tabindex="-1" aria-label="Open font list">▾</button>
+            <div class="font-combo__panel" hidden>
+              <div class="font-combo__empty hint" data-i18n="fontComboEmpty">No matching fonts</div>
+              <ul class="font-combo__list" role="listbox"></ul>
+            </div>
+          </div>
+        </div>
+        </div>
+        <button id="btn-delete-tile" class="btn btn-danger btn-block" type="button" data-i18n="delete">Delete</button>
+      </section>
+
+      <section class="panel-block">
+        <h2 data-i18n="style">Style</h2>
+        <div class="field">
+          <label data-i18n="windowBg">window_bg</label>
+          <p class="hint" data-i18n="windowBgHint">HUD window background. Opacity 0 = no background.</p>
+          <div id="picker-window-bg"></div>
+        </div>
+        <div class="field">
+          <label data-i18n="tileBg">tile_bg</label>
+          <p class="hint" data-i18n="tileBgHint">Background of each dashboard tile.</p>
+          <div id="picker-tile-bg"></div>
+        </div>
+        <div class="field">
+          <label data-i18n="borderDefault">border_default</label>
+          <p class="hint" data-i18n="borderDefaultHint">Default tile / window border.</p>
+          <div id="picker-border-default"></div>
+        </div>
+        <div class="field">
+          <label data-i18n="borderComplete">border_complete</label>
+          <p class="hint" data-i18n="borderCompleteHint">Border when a counter is complete.</p>
+          <div id="picker-border-complete"></div>
+        </div>
+        <div class="field">
+          <label class="checkbox-label">
+            <input id="cfg-window-border" type="checkbox" />
+            <span data-i18n="windowBorder">window_border</span>
+          </label>
+          <p class="hint" data-i18n="windowBorderHint">Outer border around the HUD window (uses border_default color).</p>
+        </div>
+      </section>
+
+      <section class="panel-block">
+        <h2 data-i18n="grid">Grid</h2>
+        <div class="field-row">
+          <div class="field">
+            <label data-i18n="columns">Columns</label>
+            <input id="cfg-columns" class="input input-num" type="number" min="1" max="32" />
+          </div>
+          <div class="field">
+            <label data-i18n="rows">Rows</label>
+            <input id="cfg-rows" class="input input-num" type="number" min="1" max="32" />
+          </div>
+        </div>
+        <p class="hint" data-i18n="gridResizeHint">Drag grid edges to resize.</p>
+        <div class="field-row">
+          <div class="field">
+            <label data-i18n="unitPx">Unit (px)</label>
+            <input id="cfg-unit-size" class="input input-num" type="number" min="16" max="256" />
+          </div>
+          <div class="field">
+            <label data-i18n="gap">Gap</label>
+            <input id="cfg-gap" class="input input-num" type="number" min="0" max="32" />
+          </div>
+        </div>
+        <div class="field">
+          <label data-i18n="padding">Padding</label>
+          <input id="cfg-padding" class="input input-num" type="number" min="0" max="64" />
+        </div>
+        <div class="field">
+          <label data-i18n="defaultSection">Default section</label>
+          <select id="cfg-default-section" class="input">
+            <option value="minimalist">minimalist</option>
+            <option value="extended">extended</option>
+          </select>
+        </div>
+        <h3 class="subhead" data-i18n="layoutTypography">Typography</h3>
+        <p class="hint" data-i18n="layoutTypographyHint">Saved in the layout [style]. If omitted when importing an old layout, values fall back to er_overlay.toml next to this page (else built-in defaults).</p>
+        <div class="field-row">
+          <div class="field">
+            <label data-i18n="textSize">text_size</label>
+            <input id="cfg-text-size" class="input input-num" type="number" min="4" max="72" step="1" />
+          </div>
+          <div class="field">
+            <label data-i18n="overlayScale">scale</label>
+            <input id="cfg-overlay-scale" class="input input-num" type="number" min="0.25" max="4" step="0.05" />
+          </div>
+        </div>
+        <div class="field">
+          <label data-i18n="font">font</label>
+          <p class="hint" data-i18n="fontHint">Windows family name (e.g. Consolas) or a .ttf/.otf path relative to the DLL (e.g. fonts/Mantinia.ttf).</p>
+          <div class="font-combo" data-font-combo="style">
+            <input id="cfg-font" class="input font-combo__input" type="text" data-i18n-placeholder="fontPlaceholder" placeholder="Segoe UI" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" />
+            <button type="button" class="font-combo__toggle" tabindex="-1" aria-label="Open font list">▾</button>
+            <div class="font-combo__panel" hidden>
+              <div class="font-combo__empty hint" data-i18n="fontComboEmpty">No matching fonts</div>
+              <ul class="font-combo__list" role="listbox"></ul>
+            </div>
+          </div>
+          <div class="field-row" style="margin-top: 0.5rem; gap: 0.5rem;">
+            <button id="btn-list-fonts" class="btn" type="button" data-i18n="listFonts">Reload system fonts</button>
+            <label class="btn" style="cursor: pointer;">
+              <span data-i18n="loadFontFile">Load .ttf/.otf for preview</span>
+              <input id="cfg-font-file" type="file" accept=".ttf,.otf,.ttc" hidden />
+            </label>
+          </div>
+          <p class="hint" data-i18n="fontFileHint">Loading a file sets font to fonts/&lt;name&gt; for export — copy that file next to the DLL. Preview uses the loaded file in this browser.</p>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <script src="layout_editor_assets/catalog.js?v=17"></script>
+  <script src="layout_editor_assets/i18n.js?v=18"></script>
+  <script src="layout_editor_assets/color_picker.js?v=14"></script>
+  <script src="layout_editor_assets/app.js?v=18"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+# place = "Localisation précise" facultatif, visible au survol. Sinon, affiche le nom de la région.
+# Traductions modifiables ; région canonique et flags conservés.
+# V0.6.1 — edit order, names, regions, or remove entries.
+# Unknown regional group 1 IDs can be provided by the user; not validated.
+# Base/DLC is an explicit category. Duplicate flags are rejected.
+
+[[bosses]]
+name = "[1] Iudex Gundyr"
+region = "Cemetery of Ash"
+region_name = "Cimetière des Cendres"
+flag = 14000800
+dlc = false
+
+[[bosses]]
+name = "[2] Vordt de la Vallée boréale"
+region = "High Wall of Lothric"
+region_name = "Grand mur de Lothric"
+flag = 13000800
+dlc = false
+
+[[bosses]]
+name = "[11] Danseuse de la Vallée boréale"
+region = "High Wall of Lothric"
+region_name = "Grand mur de Lothric"
+flag = 13000890
+dlc = false
+
+[[bosses]]
+name = "[3] Arbre géant maudit"
+region = "Undead Settlement"
+region_name = "Camp de Mort-vivants"
+flag = 13100800
+dlc = false
+
+[[bosses]]
+name = "[4] Sage de cristal"
+region = "Road of Sacrifices"
+region_name = "Route des Sacrifices"
+flag = 13300850
+dlc = false
+
+[[bosses]]
+name = "[5] Diacres des Profondeurs"
+region = "Cathedral of the Deep"
+region_name = "Cathédrale des Profondeurs"
+flag = 13500800
+dlc = false
+
+[[bosses]]
+name = "[6] Veilleurs des Abysses"
+region = "Farron Keep"
+region_name = "Bastion de Farron"
+flag = 13300800
+dlc = false
+
+[[bosses]]
+name = "[7] Chef suprême Wolnir"
+region = "Catacombs of Carthus"
+region_name = "Catacombes de Carthus"
+flag = 13800800
+dlc = false
+
+[[bosses]]
+name = "[8] Vieux Roi démoniaque"
+region = "Smouldering Lake"
+region_name = "Lac incandescent"
+flag = 13800830
+dlc = false
+
+[[bosses]]
+name = "[9] Grand maître Sulyvahn"
+region = "Irithyll of the Boreal Valley"
+region_name = "Irithyll de la Vallée boréale"
+flag = 13700850
+dlc = false
+
+[[bosses]]
+name = "[11] Aldrich, le Dévoreur des Dieux"
+region = "Anor Londo"
+region_name = "Anor Londo"
+flag = 13700800
+dlc = false
+
+[[bosses]]
+name = "[10] Yhorm le Géant"
+region = "Profaned Capital"
+region_name = "Capitale profanée"
+flag = 13900800
+dlc = false
+
+[[bosses]]
+name = "[12] Armure de Tueur de Dragons"
+region = "Lothric Castle"
+region_name = "Château de Lothric"
+flag = 13010800
+dlc = false
+
+[[bosses]]
+name = "[12] Oceiros, le Roi illuminé"
+region = "Consumed King's Garden"
+region_name = "Jardin du Roi illuminé"
+flag = 13000830
+dlc = false
+
+[[bosses]]
+name = "[15] Gundyr le Champion"
+region = "Untended Graves"
+region_name = "Sépultures oubliées"
+flag = 14000830
+dlc = false
+
+[[bosses]]
+name = "[16] Lorian, Prince aîné | Princes jumeaux Lothric et Lorian"
+region = "Grand Archives"
+region_name = "Grandes archives"
+flag = 13410830
+dlc = false
+
+[[bosses]]
+name = "[14] Vouivre ancienne"
+region = "Archdragon Peak"
+region_name = "Pic du Dragon ancien"
+flag = 13200800
+dlc = false
+
+[[bosses]]
+name = "[14] Roi des Tempêtes | Roi sans nom"
+region = "Archdragon Peak"
+region_name = "Pic du Dragon ancien"
+flag = 13200850
+dlc = false
+
+[[bosses]]
+name = "[17] Âme des Cendres"
+region = "Kiln of the First Flame"
+region_name = "Kiln de la Première Flamme"
+flag = 14100800
+dlc = false
+
+[[bosses]]
+name = "[18] Soeur Friede | Père Ariandel et Friede | Friede la Flamme noire"
+region = "Ashes of Ariandel"
+region_name = "Cendres d'Ariandel"
+flag = 14500800
+dlc = true
+
+[[bosses]]
+name = "[18] Garde-stèle du Champion et Grand loup garde-stèle"
+region = "Ashes of Ariandel"
+region_name = "Cendres d'Ariandel"
+flag = 14500860
+dlc = true
+
+[[bosses]]
+name = "[19] Démon abyssal & Démon blessé | Prince démoniaque"
+region = "The Dreg Heap"
+region_name = "Capharnaüm"
+flag = 15000800
+dlc = true
+
+[[bosses]]
+name = "[20] Aube, Lance de l'Église"
+region = "The Ringed City"
+region_name = "La Cité enclavée"
+flag = 15100800
+dlc = true
+
+[[bosses]]
+name = "[20] Midir, Fléau des Ténèbres"
+region = "The Ringed City"
+region_name = "La Cité enclavée"
+flag = 15100850
+dlc = true
+
+[[bosses]]
+name = "[20] Gael, le Chevalier-esclave"
+region = "The Ringed City"
+region_name = "La Cité enclavée"
+flag = 15110800
+dlc = true

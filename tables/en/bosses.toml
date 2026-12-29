@@ -1,0 +1,154 @@
+# Optional place = "Detailed location" is shown only on hover. Without it, the region label is shown.
+# V0.6.1 — edit order, names, regions, or remove entries.
+# Unknown regional group 1 IDs can be provided by the user; not validated.
+# Base/DLC is an explicit category. Duplicate flags are rejected.
+
+[[bosses]]
+name = "[1] Iudex Gundyr"
+region = "Cemetery of Ash"
+flag = 14000800
+dlc = false
+
+[[bosses]]
+name = "[2] Vordt of the Boreal Valley"
+region = "High Wall of Lothric"
+flag = 13000800
+dlc = false
+
+[[bosses]]
+name = "[11] Dancer of the Boreal Valley"
+region = "High Wall of Lothric"
+flag = 13000890
+dlc = false
+
+[[bosses]]
+name = "[3] Curse-rotted Greatwood"
+region = "Undead Settlement"
+flag = 13100800
+dlc = false
+
+[[bosses]]
+name = "[4] Crystal Sage"
+region = "Road of Sacrifices"
+flag = 13300850
+dlc = false
+
+[[bosses]]
+name = "[5] Deacons of the Deep"
+region = "Cathedral of the Deep"
+flag = 13500800
+dlc = false
+
+[[bosses]]
+name = "[6] Abyss Watchers"
+region = "Farron Keep"
+flag = 13300800
+dlc = false
+
+[[bosses]]
+name = "[7] High Lord Wolnir"
+region = "Catacombs of Carthus"
+flag = 13800800
+dlc = false
+
+[[bosses]]
+name = "[8] Old Demon King"
+region = "Smouldering Lake"
+flag = 13800830
+dlc = false
+
+[[bosses]]
+name = "[9] Pontiff Sulyvahn"
+region = "Irithyll of the Boreal Valley"
+flag = 13700850
+dlc = false
+
+[[bosses]]
+name = "[11] Aldrich, Devourer of Gods"
+region = "Anor Londo"
+flag = 13700800
+dlc = false
+
+[[bosses]]
+name = "[10] Yhorm the Giant"
+region = "Profaned Capital"
+flag = 13900800
+dlc = false
+
+[[bosses]]
+name = "[12] Dragonslayer Armour"
+region = "Lothric Castle"
+flag = 13010800
+dlc = false
+
+[[bosses]]
+name = "[12] Oceiros, the Consumed King"
+region = "Consumed King's Garden"
+flag = 13000830
+dlc = false
+
+[[bosses]]
+name = "[15] Champion Gundyr"
+region = "Untended Graves"
+flag = 14000830
+dlc = false
+
+[[bosses]]
+name = "[16] Lorian, Elder Prince | Twin Princes Lothric and Lorian"
+region = "Grand Archives"
+flag = 13410830
+dlc = false
+
+[[bosses]]
+name = "[14] Ancient Wyvern"
+region = "Archdragon Peak"
+flag = 13200800
+dlc = false
+
+[[bosses]]
+name = "[14] King of the Storm | Nameless King"
+region = "Archdragon Peak"
+flag = 13200850
+dlc = false
+
+[[bosses]]
+name = "[17] Soul of Cinder"
+region = "Kiln of the First Flame"
+flag = 14100800
+dlc = false
+
+[[bosses]]
+name = "[18] Sister Friede | Father Ariandel and Friede | Blackflame Friede"
+region = "Ashes of Ariandel"
+flag = 14500800
+dlc = true
+
+[[bosses]]
+name = "[18] Champion's Gravetender & Gravetender Greatwolf"
+region = "Ashes of Ariandel"
+flag = 14500860
+dlc = true
+
+[[bosses]]
+name = "[19] Demon in Pain & Demon from Below | Demon Prince"
+region = "The Dreg Heap"
+flag = 15000800
+dlc = true
+
+[[bosses]]
+name = "[20] Halflight, Spear of the Church"
+region = "The Ringed City"
+flag = 15100800
+dlc = true
+
+[[bosses]]
+name = "[20] Darkeater Midir"
+region = "The Ringed City"
+flag = 15100850
+dlc = true
+
+[[bosses]]
+name = "[20] Slave Knight Gael"
+region = "The Ringed City"
+flag = 15110800
+dlc = true

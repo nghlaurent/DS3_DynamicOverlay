@@ -1,0 +1,333 @@
+# V0.6.1 — optional flag = Event Flag of use/deposit/donation.
+# schema_version = 2 makes missing flag explicit: inventory only.
+# Custom IDs need an explicit storage = "primary" or "combined".
+# No flag for Estus/Bone or materials. Never guess a flag.
+# key = unique HUD identifier; assets/icons/<key>.png by default.
+# Optional file = "custom.png" overrides the PNG filename (not a path).
+schema_version = 2
+
+[[groups]]
+kind = "upgrades"
+name = "Upgrade progress"
+
+[[groups.items]]
+id = 0x4000085D
+key = "estus_shard"
+name = "Estus Shard"
+target = 11
+
+[[groups.items]]
+id = 0x4000085F
+key = "undead_bone_shard"
+name = "Undead Bone Shard"
+target = 10
+
+[[groups]]
+kind = "cinders"
+name = "Cinders of a Lord"
+
+[[groups.items]]
+id = 0x4000084B
+key = "cinder_abyss_watchers"
+name = "Abyss Watchers"
+flag = 9213
+
+[[groups.items]]
+id = 0x4000084C
+key = "cinder_aldrich"
+name = "Aldrich"
+flag = 9212
+
+[[groups.items]]
+id = 0x4000084D
+key = "cinder_yhorm_the_giant"
+name = "Yhorm the Giant"
+flag = 9214
+
+[[groups.items]]
+id = 0x4000084E
+key = "cinder_lothric"
+name = "Lothric"
+flag = 9211
+
+[[groups]]
+kind = "coals"
+name = "Coals"
+
+[[groups.items]]
+id = 0x40000837
+key = "farron_coal"
+name = "Farron Coal"
+flag = 300
+
+[[groups.items]]
+id = 0x40000838
+key = "sage_s_coal"
+name = "Sage's Coal"
+flag = 301
+
+[[groups.items]]
+id = 0x40000839
+key = "giant_s_coal"
+name = "Giant's Coal"
+flag = 302
+
+[[groups.items]]
+id = 0x4000083A
+key = "profaned_coal"
+name = "Profaned Coal"
+flag = 303
+
+[[groups]]
+kind = "keys"
+name = "Keys and access"
+
+[[groups.items]]
+id = 0x400007D1
+key = "lift_chamber_key"
+name = "Lift Chamber Key"
+flag = 63000155
+
+[[groups.items]]
+id = 0x400007D5
+key = "small_doll"
+name = "Small Doll"
+
+[[groups.items]]
+id = 0x400007D7
+key = "jailbreaker_s_key"
+name = "Jailbreaker's Key"
+flag = 63900450
+
+[[groups.items]]
+id = 0x400007D8
+key = "jailer_s_key_ring"
+name = "Jailer's Key Ring"
+flag = 63900550
+
+[[groups.items]]
+id = 0x400007D9
+key = "grave_key"
+name = "Grave Key"
+flag = 63100450
+
+[[groups.items]]
+id = 0x400007DA
+key = "cell_key"
+name = "Cell Key"
+flag = 63000156
+
+[[groups.items]]
+id = 0x400007DC
+key = "old_cell_key"
+name = "Old Cell Key"
+flag = 63900425
+
+[[groups.items]]
+id = 0x400007DD
+key = "tower_key"
+name = "Tower Key"
+flag = 64000250
+
+[[groups.items]]
+id = 0x400007DE
+key = "grand_archives_key"
+name = "Grand Archives Key"
+flag = 63410400
+
+[[groups.items]]
+id = 0x40000836
+key = "small_lothric_banner"
+name = "Small Lothric Banner"
+
+[[groups.items]]
+id = 0x40000845
+key = "basin_of_vows"
+name = "Basin of Vows"
+flag = 13000885
+
+[[groups.items]]
+id = 0x40000859
+key = "coiled_sword"
+name = "Coiled Sword"
+flag = 14000101
+
+[[groups.items]]
+id = 0x4000086B
+key = "contraption_key"
+name = "Contraption Key"
+flag = 14500610
+
+[[groups.items]]
+id = 0x4000086C
+key = "small_envoy_banner"
+name = "Small Envoy Banner"
+
+[[groups]]
+kind = "materials"
+name = "Materials"
+
+[[groups.items]]
+id = 0x400003E8
+key = "titanite_shard_1"
+name = "Titanite Shard"
+
+[[groups.items]]
+id = 0x400003E9
+key = "titanite_shard_2"
+name = "Large Titanite Shard"
+
+[[groups.items]]
+id = 0x400003EA
+key = "titanite_shard_3"
+name = "Titanite Chunk"
+
+[[groups.items]]
+id = 0x400003EB
+key = "titanite_slab"
+name = "Titanite Slab"
+
+[[groups.items]]
+id = 0x400003FC
+key = "titanite_scale"
+name = "Titanite Scale"
+
+[[groups.items]]
+id = 0x40000406
+key = "twinkling_titanite"
+name = "Twinkling Titanite"
+
+# TGA v3.4.0 Ores list; primary inventory quantities, no flags.
+[[groups]]
+kind = "materials"
+name = "Infusions"
+
+[[groups.items]]
+id = 0x4000044C
+key = "heavy_gem"
+name = "Heavy Gem"
+
+[[groups.items]]
+id = 0x40000456
+key = "sharp_gem"
+name = "Sharp Gem"
+
+[[groups.items]]
+id = 0x40000460
+key = "refined_gem"
+name = "Refined Gem"
+
+[[groups.items]]
+id = 0x4000046A
+key = "crystal_gem"
+name = "Crystal Gem"
+
+[[groups.items]]
+id = 0x40000474
+key = "simple_gem"
+name = "Simple Gem"
+
+[[groups.items]]
+id = 0x4000047E
+key = "fire_gem"
+name = "Fire Gem"
+
+[[groups.items]]
+id = 0x40000488
+key = "chaos_gem"
+name = "Chaos Gem"
+
+[[groups.items]]
+id = 0x40000492
+key = "lightning_gem"
+name = "Lightning Gem"
+
+[[groups.items]]
+id = 0x4000049C
+key = "deep_gem"
+name = "Deep Gem"
+
+[[groups.items]]
+id = 0x400004A6
+key = "dark_gem"
+name = "Dark Gem"
+
+[[groups.items]]
+id = 0x400004B0
+key = "poison_gem"
+name = "Poison Gem"
+
+[[groups.items]]
+id = 0x400004BA
+key = "blood_gem"
+name = "Blood Gem"
+
+[[groups.items]]
+id = 0x400004C4
+key = "raw_gem"
+name = "Raw Gem"
+
+[[groups.items]]
+id = 0x400004CE
+key = "blessed_gem"
+name = "Blessed Gem"
+
+[[groups.items]]
+id = 0x400004D8
+key = "hollow_gem"
+name = "Hollow Gem"
+
+[[groups.items]]
+id = 0x400004E2
+key = "shriving_stone"
+name = "Shriving Stone"
+
+# Malus rings — TGA v3.4.0 accessory IDs; no flags.
+[[groups]]
+kind = "rings"
+name = "Malus rings"
+
+[[groups.items]]
+id = 0x20005078
+key = "calamity_ring"
+name = "Calamity Ring"
+
+[[groups.items]]
+id = 0x20004FCE
+key = "skull_ring"
+name = "Skull Ring"
+
+[[groups.items]]
+id = 0x200050FA
+key = "carthus_bloodring"
+name = "Carthus Bloodring"
+
+[[groups.items]]
+id = 0x20004F4C
+key = "dusk_crown_ring"
+name = "Dusk Crown Ring"
+
+[[groups.items]]
+id = 0x20005046
+key = "prisoner_s_chain"
+name = "Prisoner's Chain"
+
+[[groups.items]]
+id = 0x2000500A
+key = "magic_clutch_ring"
+name = "Magic Clutch Ring"
+
+[[groups.items]]
+id = 0x2000501E
+key = "fire_clutch_ring"
+name = "Fire Clutch Ring"
+
+[[groups.items]]
+id = 0x20005014
+key = "lightning_clutch_ring"
+name = "Lightning Clutch Ring"
+
+[[groups.items]]
+id = 0x20005028
+key = "dark_clutch_ring"
+name = "Dark Clutch Ring"

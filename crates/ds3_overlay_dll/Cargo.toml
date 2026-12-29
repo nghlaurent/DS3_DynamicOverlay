@@ -1,0 +1,33 @@
+[package]
+name = "ds3_overlay_dll"
+description = "Injected Dark Souls III overlay DLL (DX11 + ImGui via hudhook)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+build = "build.rs"
+
+[lib]
+name = "ds3_overlay"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+# Only the developer build enables the extra F6/F7 diagnostics.
+dev-tools = []
+
+[dependencies]
+ds3_overlay_common.workspace = true
+ds3_checks_extractor = { path = "../../companion/ds3_checks_extractor" }
+hudhook.workspace = true
+imgui.workspace = true
+image.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ds3_overlay_plugin_api = { path = "../ds3_overlay_plugin_api" }
+toml.workspace = true
+tracing.workspace = true
+windows = { workspace = true, features = [
+    "Win32_System_LibraryLoader",
+    "Win32_System_Threading",
+] }

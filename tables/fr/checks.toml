@@ -1,0 +1,189 @@
+# Default selection: Randomizer v0.4.1 "Hints for key items", excluding Path of the Dragon.
+# 17 major key-item LOCATIONS (not the randomized item contents).
+# Source: user ItemLotParam.csv, existing goods registry, randomizer major-key-item list.
+# Dynamic checks use vanilla_flag only in vanilla mode. Unresolved rows remain unknown.
+# related_lot_ids: exact vanilla group. randomizer_lot_groups: audited alternatives
+# accepted only with the original acquisition flag and exact peer membership.
+# continuation_end: bounded, previously unused vanilla IDs after a contiguous group.
+# shop_flag: validated finite-shop purchase bit; requires matching shop rows in randomizer mode.
+
+[[check]]
+region = "Cemetery of Ash"
+region_name = "Cimetière des Cendres"
+name = "Épée torsadée"
+place = "Récompense d’Iudex Gundyr"
+dynamic = true
+lot_id = 2180
+continuation_end = 2187
+randomizer_lot_groups = [[2180, 2181]]
+vanilla_flag = 50002180
+
+[[check]]
+region = "Firelink Shrine"
+region_name = "Sanctuaire de Lige-feu"
+name = "Clé de la salle de l'ascenseur"
+place = "Récompense de Leonhard"
+dynamic = true
+lot_id = 60910
+randomizer_lot_groups = [[50901, 60910], [50902, 50903, 60910, 60911], [50901, 50902, 60910, 60911]]
+vanilla_flag = 50006091
+related_lot_ids = [50902]
+
+[[check]]
+region = "Firelink Shrine"
+region_name = "Sanctuaire de Lige-feu"
+name = "Clé de la tour"
+place = "Servante du sanctuaire"
+dynamic = true
+shop_flag = 74001020
+
+[[check]]
+region = "High Wall of Lothric"
+region_name = "Grand mur de Lothric"
+name = "Clé de cellule"
+place = "Objet au Grand mur de Lothric"
+dynamic = true
+lot_id = 3000210
+continuation_end = 3000217
+vanilla_flag = 53000210
+
+[[check]]
+region = "High Wall of Lothric"
+region_name = "Grand mur de Lothric"
+name = "Petite bannière de Lothric"
+place = "Récompense d’Emma, grande prêtresse"
+dynamic = true
+lot_id = 62300
+randomizer_lot_groups = [[52301, 62300], [52302, 62300]]
+vanilla_flag = 50006232
+related_lot_ids = [52300]
+
+[[check]]
+region = "High Wall of Lothric"
+region_name = "Grand mur de Lothric"
+name = "Bassin des serments"
+place = "Récompense d’Emma, grande prêtresse"
+dynamic = true
+lot_id = 62320
+randomizer_lot_groups = [[52300, 62320], [52300, 52301, 62320, 62321]]
+vanilla_flag = 50006230
+related_lot_ids = [52302]
+
+[[check]]
+region = "Farron Keep"
+region_name = "Bastion de Farron"
+name = "Cendres du Seigneur (Veilleurs des Abysses)"
+place = "Récompense des Veilleurs des Abysses"
+dynamic = true
+lot_id = 2100
+continuation_end = 2107
+vanilla_flag = 50002100
+related_lot_ids = [2101]
+
+[[check]]
+region = "Cathedral of the Deep"
+region_name = "Cathédrale des Profondeurs"
+name = "Petite poupée"
+place = "Récompense des Diacres des Profondeurs"
+dynamic = true
+lot_id = 2110
+vanilla_flag = 50002110
+
+[[check]]
+region = "Anor Londo"
+region_name = "Anor Londo"
+name = "Cendres du Seigneur (Aldrich)"
+place = "Récompense d’Aldrich"
+dynamic = true
+lot_id = 2130
+continuation_end = 2137
+randomizer_lot_groups = [[2130, 2131, 2132]]
+vanilla_flag = 50002130
+related_lot_ids = [2131]
+
+[[check]]
+region = "Irithyll Dungeon"
+region_name = "Irithyll Dungeon"
+name = "Clé du fugitif"
+place = "Objet du Donjon d’Irithyll"
+dynamic = true
+lot_id = 3900040
+continuation_end = 3900047
+vanilla_flag = 53900040
+
+[[check]]
+region = "Irithyll Dungeon"
+region_name = "Irithyll Dungeon"
+name = "Trousseau de clés du geôlier"
+place = "Objet du Donjon d’Irithyll"
+dynamic = true
+lot_id = 3900520
+continuation_end = 3900527
+vanilla_flag = 53900520
+
+[[check]]
+region = "Irithyll Dungeon"
+region_name = "Irithyll Dungeon"
+name = "Vieille clé de cellule"
+place = "Objet du Donjon d’Irithyll"
+dynamic = true
+lot_id = 3900610
+continuation_end = 3900617
+vanilla_flag = 53900610
+
+[[check]]
+region = "Profaned Capital"
+region_name = "Capitale profanée"
+name = "Cendres du Seigneur (Yhorm)"
+place = "Récompense de Yhorm"
+dynamic = true
+lot_id = 2170
+continuation_end = 2177
+randomizer_lot_groups = [[2170, 2171, 2172]]
+vanilla_flag = 50002170
+related_lot_ids = [2171]
+
+[[check]]
+region = "Grand Archives"
+region_name = "Grandes archives"
+name = "Clé des Grandes archives"
+place = "Objet sur Gotthard, Main noire"
+dynamic = true
+lot_id = 57000
+continuation_end = 57007
+vanilla_flag = 50006700
+related_lot_ids = [57001]
+
+[[check]]
+region = "Grand Archives"
+region_name = "Grandes archives"
+name = "Cendres du Seigneur (Lothric)"
+place = "Récompense des Princes jumeaux"
+dynamic = true
+lot_id = 2040
+continuation_end = 2047
+randomizer_lot_groups = [[2040, 2041, 2042]]
+vanilla_flag = 50002040
+related_lot_ids = [2041]
+
+[[check]]
+region = "Ashes of Ariandel"
+region_name = "Cendres d'Ariandel"
+name = "Clé du mécanisme"
+place = "Récompense de Sir Vilhelm"
+dynamic = true
+dlc = true
+lot_id = 55200
+randomizer_lot_groups = [[55200, 55201]]
+vanilla_flag = 50006520
+
+[[check]]
+region = "The Dreg Heap"
+region_name = "Capharnaüm"
+name = "Petite bannière de l'Émissaire"
+place = "Objet du Capharnaüm"
+dynamic = true
+dlc = true
+lot_id = 5000600
+continuation_end = 5000607
+vanilla_flag = 55000600
